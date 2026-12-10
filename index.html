@@ -21,7 +21,7 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 8
 <section class="view" id="aboutView"><a class="back" href="#" onclick="home();return false">← Beranda</a><div class="eyebrow">Tentang proyek</div><h1>TKJ Learning Hub</h1><div class="panel"><p>Media pembelajaran digital untuk membantu pelajar memahami Teknik Komputer dan Jaringan secara bertahap.</p><p><b>Developer: Ihsan Mulyana</b></p><p class="muted">Dikembangkan sebagai proyek pembelajaran dan referensi dasar TKJ.</p></div></section>
 </main><footer><div class="wrap foot"><div><b>TKJ <span style="color:var(--a)">LEARNING HUB</span></b><br>Media pembelajaran Teknik Komputer dan Jaringan.</div><div><a href="#" onclick="about();return false">Tentang website</a><br><span class="developer">Developed by Ihsan Mulyana</span><br>Version 2.0</div></div></footer><div class="toast" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
-const SUPABASE_URL="https://qpxqgfgesphtknplkqzs.supabase.co",SUPABASE_ANON_KEY="sb_publishable_C_LNwHjEMvwClxKKFGoz2g_9NIbeUsA";
+const SUPABASE_URL="https://gwvgewenijgpcqfctous.supabase.co",SUPABASE_ANON_KEY="sb_publishable_CutJncW70wCWMbC5uqA_Zw_R7DZthNQ";
 const configured=window.supabase&&SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("MASUKKAN")&&!SUPABASE_ANON_KEY.includes("MASUKKAN");
 const $=x=>document.getElementById(x),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let db,cats=[],lessons=[],quizzes=[],terms=[],active=null,lastCat=null,level="Semua";
