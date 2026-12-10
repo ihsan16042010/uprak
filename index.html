@@ -1,103 +1,53 @@
-<!doctype html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>TKJ Learning Hub</title>
-  <style>
-    :root{--bg:#0b1220;--panel:#131f33;--panel2:#192941;--text:#edf4ff;--muted:#a9b8cc;--accent:#5eead4;--line:#293b55}
-    *{box-sizing:border-box} body{margin:0;background:linear-gradient(150deg,#0b1220,#101c30 55%,#0b1220);color:var(--text);font:16px/1.6 Arial,sans-serif}
-    a{color:inherit;text-decoration:none} .wrap{width:min(1100px,92%);margin:auto}
-    header{padding:22px 0;border-bottom:1px solid var(--line);background:#0b1220dd;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:800;font-size:19px;letter-spacing:.2px}.brand span{color:var(--accent)}
-    .pill{font-size:12px;color:var(--accent);border:1px solid #28665f;border-radius:30px;padding:5px 10px}
-    .hero{padding:55px 0 35px}.eyebrow{color:var(--accent);font-size:13px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}
-    h1{font-size:clamp(32px,6vw,58px);line-height:1.08;margin:12px 0 16px;max-width:760px}
-    .hero p{color:var(--muted);max-width:680px;margin:0 0 24px}
-    .stats{display:flex;flex-wrap:wrap;gap:10px}.stat{background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:12px;color:var(--muted);font-size:13px}
-    .stat b{color:var(--text);font-size:17px;margin-right:5px}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:25px 0 16px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:14px}
-    .search{width:100%;padding:14px 15px;border-radius:12px;border:1px solid var(--line);background:#101b2d;color:var(--text);font-size:15px;outline:none;margin:5px 0 18px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-    .card{display:block;background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);padding:18px;border-radius:16px;transition:.18s;min-height:155px}
-    .card:hover{border-color:var(--accent);transform:translateY(-2px)}.emoji{font-size:26px}.card h3{margin:8px 0 5px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px}.card small{display:block;margin-top:12px;color:var(--accent)}
-    .content{padding:12px 0 55px}.back{display:inline-block;color:var(--accent);margin:10px 0 15px}.detail-title{font-size:clamp(27px,5vw,42px);margin:5px 0}.muted{color:var(--muted)}
-    .lesson{border:1px solid var(--line);background:var(--panel);border-radius:14px;margin:12px 0;overflow:hidden}
-    .lesson summary{cursor:pointer;padding:16px;font-weight:bold;list-style:none}.lesson summary::-webkit-details-marker{display:none}
-    .lesson summary:after{content:"＋";float:right;color:var(--accent)}.lesson[open] summary:after{content:"−"}
-    .lesson-body{padding:0 16px 17px;color:#d3deed;white-space:pre-line}.level{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);font-weight:bold}
-    .status{font-size:13px;color:var(--muted);margin:12px 0 20px}.error{color:#fecaca;background:#451c27;padding:12px;border-radius:10px}
-    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
-    .hidden{display:none!important}
-    @media(max-width:560px){header{padding:15px 0}.hero{padding:38px 0 25px}.section-head{display:block}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px;min-height:150px}.card h3{font-size:16px}.card p{font-size:12px}}
-    @media(max-width:360px){.grid{grid-template-columns:1fr}}
-  </style>
-</head>
-<body>
-<header><div class="wrap nav"><a class="brand" href="./">TKJ <span>LEARNING HUB</span></a><span class="pill">BELAJAR DARI NOL</span></div></header>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><meta name="description" content="Pembelajaran Teknik Komputer dan Jaringan"><title>TKJ Learning Hub</title>
+<style>
+:root{--bg:#0b1220;--s:#111d30;--s2:#192a41;--tx:#edf4ff;--mut:#a9b8cc;--line:#2b3d57;--a:#55dbc5;--hero:#14243a;--shadow:0 12px 32px #0002}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f7fb;--s:#fff;--s2:#eaf1f7;--tx:#172538;--mut:#617187;--line:#d8e2ec;--a:#087f75;--hero:#e7f1f4;--shadow:0 12px 30px #19314a12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 system-ui,Arial,sans-serif;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:66px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:19px}.brand span{color:var(--a)}.navright{display:flex;gap:12px;align-items:center}.navlink{font-size:13px;color:var(--mut)}.iconbtn,.btn{background:var(--s);color:var(--tx);border:1px solid var(--line);border-radius:11px;padding:9px 13px;cursor:pointer;transition:.2s}.iconbtn{width:42px;height:42px}.btn.primary{background:var(--a);color:#06221f;border-color:var(--a);font-weight:750}.btn:hover,.iconbtn:hover{transform:translateY(-2px);border-color:var(--a)}
+.hero{padding:38px 0 28px}.hero-box{padding:clamp(25px,5vw,52px);background:linear-gradient(125deg,var(--hero),var(--s));border:1px solid var(--line);border-radius:24px}.eyebrow{color:var(--a);font-size:11px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.08;max-width:760px;margin:12px 0}.hero p{color:var(--mut);max-width:700px}.actions{display:flex;gap:10px;flex-wrap:wrap}.metrics{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.metric,.chip{border:1px solid var(--line);border-radius:99px;padding:6px 12px;color:var(--mut);font-size:12px}.metric b{color:var(--tx);font-size:15px}
+.section{padding:22px 0 35px}.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:15px;gap:12px}.head h2{margin:0;font-size:24px}.head p{margin:3px 0;color:var(--mut);font-size:13px}.searchrow{display:flex;gap:10px;margin:15px 0}.search,.select{background:var(--s);color:var(--tx);border:1px solid var(--line);border-radius:11px;padding:12px;min-width:0}.search{flex:1}.select{max-width:160px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--s);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,border-color .22s}.card:hover{transform:translateY(-5px);border-color:var(--a)}.cardimg{height:115px;width:100%;object-fit:cover;background:var(--s2)}.cardbody{padding:14px}.card h3{font-size:17px;margin:4px 0}.card p{color:var(--mut);font-size:12px;margin:0}.cardfoot{color:var(--a);font-size:12px;font-weight:750;margin-top:10px}.cardtop{display:flex;justify-content:space-between}.count{color:var(--mut);font-size:11px}
+.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.feature,.panel,.term{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px}.feature p,.muted{color:var(--mut);font-size:13px}.view{display:none;min-height:65vh;padding:26px 0 45px}.view.active{display:block;animation:pageIn .38s ease both}@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.back{color:var(--a);display:inline-block;margin-bottom:17px;font-size:13px}.detailhead{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center}.detailhead h1{font-size:clamp(29px,5vw,44px);margin:6px 0;line-height:1.15}.detailimg{width:100%;height:210px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}.tabs{display:flex;gap:8px;overflow:auto;padding:18px 0 12px}.tab{white-space:nowrap;background:var(--s);border:1px solid var(--line);color:var(--mut);padding:8px 13px;border-radius:99px}.tab.active{background:var(--a);color:#06221f;font-weight:800}.lesson{background:var(--s);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}.lesson summary{cursor:pointer;list-style:none;padding:15px;display:flex;gap:12px;align-items:center}.lesson summary::-webkit-details-marker{display:none}.lesson summary:after{content:"＋";margin-left:auto;color:var(--a);font-size:20px}.lesson[open] summary:after{content:"−"}.num{width:34px;height:34px;display:grid;place-items:center;background:var(--s2);border-radius:9px;color:var(--a);flex:none}.meta{font-size:11px;color:var(--mut)}.lessonbody{padding:0 17px 18px 60px}.lessonbody p{margin:10px 0}.lessonbody h4{margin:15px 0 4px}.lessonbody img{max-width:100%;max-height:300px;object-fit:contain;border-radius:12px;margin:12px 0}.smallbtn{background:var(--s2);border:1px solid var(--line);color:var(--tx);border-radius:9px;padding:7px 10px;margin:8px 5px 0 0;font-size:12px}.smallbtn.done{color:var(--a);border-color:var(--a)}.progress{height:7px;background:var(--s2);border-radius:9px;margin:10px 0}.progress span{display:block;height:100%;background:var(--a);border-radius:9px;width:0}.glossary{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.term b{color:var(--a)}.term p{font-size:13px;color:var(--mut);margin:3px 0 0}.quizopt{display:block;width:100%;text-align:left;background:var(--s2);border:1px solid var(--line);color:var(--tx);border-radius:9px;padding:10px;margin:8px 0}.quizopt.selected{border-color:var(--a)}.status,.empty{padding:13px;border:1px dashed var(--line);border-radius:11px;color:var(--mut);font-size:13px}footer{border-top:1px solid var(--line);padding:25px 0;margin-top:25px;color:var(--mut);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.developer{font-weight:750;color:var(--tx)}.reveal{opacity:0;transform:translateY(17px);transition:opacity .55s,transform .55s}.reveal.visible{opacity:1;transform:none}.veil{position:fixed;inset:0;background:var(--bg);z-index:30;display:grid;place-items:center;transition:.35s}.veil.hide{opacity:0;visibility:hidden}.spinner{width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--a);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:var(--tx);color:var(--bg);padding:9px 14px;border-radius:9px;transition:.2s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.detailhead{grid-template-columns:1fr}.detailimg{height:175px}.featuregrid{grid-template-columns:1fr 1fr}}@media(max-width:500px){.nav{height:60px}.navlink{display:none}.grid{gap:9px}.cardimg{height:85px}.cardbody{padding:11px}.card h3{font-size:14px}.card p{font-size:11px}.searchrow{flex-wrap:wrap}.select{max-width:none;width:100%}.lessonbody{padding-left:16px}.glossary{grid-template-columns:1fr}.featuregrid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="veil" id="veil"><div><div class="spinner"></div><p class="meta">Menyiapkan ruang belajar...</p></div></div>
+<header><div class="wrap nav"><a class="brand" href="#" onclick="home();return false">TKJ <span>LEARNING HUB</span></a><div class="navright"><a class="navlink" href="#" onclick="home();return false">Materi</a><a class="navlink" href="#" onclick="glossaryView();return false">Glosarium</a><button class="iconbtn" id="theme">☀</button></div></div></header>
 <main class="wrap">
-  <section id="home">
-    <div class="hero">
-      <div class="eyebrow">Teknik Komputer dan Jaringan</div>
-      <h1>Bangun kemampuan teknologi, satu materi setiap hari.</h1>
-      <p>Tempat belajar TKJ dari tingkat pemula hingga lanjutan. Pelajari perangkat komputer, sistem operasi, jaringan, konfigurasi router, server, pemrograman, dan keamanan digital.</p>
-      <div class="stats"><div class="stat"><b id="categoryCount">10</b> bidang belajar</div><div class="stat"><b>3</b> tingkat pembelajaran</div><div class="stat"><b>24/7</b> akses materi</div></div>
-    </div>
-    <div class="section-head"><div><h2>Jelajahi materi</h2><p>Pilih bidang yang ingin kamu pelajari.</p></div></div>
-    <input class="search" id="search" type="search" placeholder="Cari kategori atau judul materi...">
-    <div id="categories" class="grid"></div>
-    <p id="status" class="status">Menghubungkan ke database materi...</p>
-  </section>
-  <section id="detail" class="content hidden">
-    <a class="back" href="./">← Kembali ke semua kategori</a>
-    <div class="eyebrow">Materi pembelajaran</div><h2 id="detailTitle" class="detail-title"></h2><p id="detailDescription" class="muted"></p>
-    <div id="lessons"></div>
-  </section>
-</main>
-<footer><div class="wrap">TKJ Learning Hub · Media pembelajaran Teknik Komputer dan Jaringan.</div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-  // Isi dua nilai ini setelah membuat project Supabase.
-  const SUPABASE_URL = "https://qpxqgfgesphtknplkqzs.supabase.co";
-  const SUPABASE_ANON_KEY = "sb_publishable_C_LNwHjEMvwClxKKFGoz2g_9NIbeUsA";
-  const ready = window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("MASUKKAN") && !SUPABASE_ANON_KEY.includes("MASUKKAN");
-  let categories = [], lessons = [];
-  const $ = id => document.getElementById(id);
-  const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  function showStatus(message, isError=false){$("status").textContent=message;$("status").className=isError?"status error":"status";}
-  function renderCategories(query=""){
-    const q=query.toLowerCase();
-    const filtered=categories.filter(c => (c.title+" "+c.description).toLowerCase().includes(q) || lessons.some(l=>l.category_id===c.id && (l.title+" "+l.summary).toLowerCase().includes(q)));
-    $("categories").innerHTML=filtered.map(c=>{
-      const count=lessons.filter(l=>l.category_id===c.id).length;
-      return `<a class="card" href="?kategori=${encodeURIComponent(c.slug)}" target="_blank" rel="noopener"><div class="emoji">${escapeHTML(c.icon||"📘")}</div><h3>${escapeHTML(c.title)}</h3><p>${escapeHTML(c.description)}</p><small>${count} materi · Buka di tab baru ↗</small></a>`;
-    }).join("") || "<p class='muted'>Materi tidak ditemukan.</p>";
-  }
-  function renderDetail(){
-    const slug=new URLSearchParams(location.search).get("kategori");
-    if(!slug)return;
-    const category=categories.find(c=>c.slug===slug);
-    if(!category){$("home").classList.remove("hidden");showStatus("Kategori tidak ditemukan.",true);return;}
-    $("home").classList.add("hidden");$("detail").classList.remove("hidden");
-    $("detailTitle").textContent=category.title;$("detailDescription").textContent=category.description;
-    const list=lessons.filter(l=>l.category_id===category.id).sort((a,b)=>a.sort_order-b.sort_order);
-    $("lessons").innerHTML=list.map(l=>`<details class="lesson"><summary><span class="level">${escapeHTML(l.level)}</span><br>${escapeHTML(l.title)}<br><span class="muted" style="font-size:13px;font-weight:normal">${escapeHTML(l.summary)}</span></summary><div class="lesson-body">${escapeHTML(l.content)}</div></details>`).join("") || "<p class='muted'>Belum ada materi untuk kategori ini.</p>";
-  }
-  async function start(){
-    if(!ready){showStatus("Website sudah dibuat. Hubungkan Supabase dengan mengisi URL dan anon public key di index.html.",true);return;}
-    try{
-      const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
-      const [catRes,lessonRes]=await Promise.all([db.from("categories").select("*").order("sort_order"),db.from("lessons").select("*").order("sort_order")]);
-      if(catRes.error)throw catRes.error;if(lessonRes.error)throw lessonRes.error;
-      categories=catRes.data||[];lessons=lessonRes.data||[];
-      $("categoryCount").textContent=categories.length;
-      renderCategories();renderDetail();
-      if(!new URLSearchParams(location.search).get("kategori"))showStatus(`${categories.length} kategori dan ${lessons.length} materi berhasil dimuat dari Supabase.`);
-    }catch(e){showStatus("Gagal memuat materi dari Supabase: "+(e.message||"periksa konfigurasi database."),true);}
-  }
-  $("search").addEventListener("input",e=>renderCategories(e.target.value));
-  start();
-</script>
-</body>
-</html>
+<section class="view active" id="homeView"><div class="hero reveal"><div class="hero-box"><div class="eyebrow">Teknik Komputer dan Jaringan</div><h1>Belajar teknologi. Pahami prosesnya. Bangun keahlianmu.</h1><p>Platform pembelajaran TKJ dari konsep dasar hingga tingkat lanjutan. Pelajari komputer, jaringan, server, pemrograman, dan keamanan digital melalui materi terstruktur.</p><div class="actions"><a class="btn primary" href="#materi">Jelajahi materi ↓</a><button class="btn" onclick="glossaryView()">Buka glosarium</button></div><div class="metrics"><div class="metric"><b id="catCount">10</b> bidang</div><div class="metric"><b id="lessonCount">—</b> materi</div><div class="metric"><b>3</b> tingkat belajar</div></div></div></div>
+<section class="section" id="materi"><div class="head"><div><h2>Jelajahi bidang TKJ</h2><p>Pilih kategori untuk melihat kurikulum.</p></div><span class="chip">Belajar mandiri</span></div><div class="searchrow"><input id="search" class="search" placeholder="Cari kategori atau materi..." type="search"><select id="filter" class="select"><option value="">Semua tingkat</option><option>Pemula</option><option>Menengah</option><option>Lanjutan</option></select></div><div id="cards" class="grid"></div><p id="status" class="status">Menghubungkan ke database...</p></section>
+<section class="section reveal"><div class="head"><div><h2>Belajar lebih terarah</h2><p>Fitur pendukung pembelajaran.</p></div></div><div class="featuregrid"><div class="feature">📚<b>Materi terstruktur</b><p>Topik disusun berdasarkan bidang dan tingkat kesulitan.</p></div><div class="feature">🧠<b>Kuis pemahaman</b><p>Latihan soal dan pembahasan setelah menjawab.</p></div><div class="feature">🔖<b>Bookmark & progres</b><p>Simpan materi dan tandai selesai pada perangkat.</p></div></div></section></section>
+<section class="view" id="categoryView"><a class="back" href="#" onclick="home();return false">← Semua bidang</a><div class="detailhead"><div><div class="eyebrow">Kurikulum pembelajaran</div><h1 id="catTitle"></h1><p class="muted" id="catDesc"></p><div class="progress"><span id="progressBar"></span></div><div class="meta" id="progressText"></div></div><img id="catImage" class="detailimg" alt=""></div><div class="tabs" id="tabs"><button class="tab active" data-level="Semua">Semua materi</button><button class="tab" data-level="Pemula">Pemula</button><button class="tab" data-level="Menengah">Menengah</button><button class="tab" data-level="Lanjutan">Lanjutan</button></div><div id="lessonList"></div></section>
+<section class="view" id="glossaryView"><a class="back" href="#" onclick="home();return false">← Beranda</a><div class="eyebrow">Kamus istilah</div><h1>Glosarium TKJ</h1><input id="glossSearch" class="search" placeholder="Cari istilah..."><div id="terms" class="glossary"></div></section>
+<section class="view" id="quizView"><a class="back" href="#" onclick="backCategory();return false">← Kembali ke materi</a><div class="eyebrow">Uji pemahaman</div><h1 id="quizTitle">Kuis</h1><div id="quizBody"></div></section>
+<section class="view" id="aboutView"><a class="back" href="#" onclick="home();return false">← Beranda</a><div class="eyebrow">Tentang proyek</div><h1>TKJ Learning Hub</h1><div class="panel"><p>Media pembelajaran digital untuk membantu pelajar memahami Teknik Komputer dan Jaringan secara bertahap.</p><p><b>Developer: Ihsan Mulyana</b></p><p class="muted">Dikembangkan sebagai proyek pembelajaran dan referensi dasar TKJ.</p></div></section>
+</main><footer><div class="wrap foot"><div><b>TKJ <span style="color:var(--a)">LEARNING HUB</span></b><br>Media pembelajaran Teknik Komputer dan Jaringan.</div><div><a href="#" onclick="about();return false">Tentang website</a><br><span class="developer">Developed by Ihsan Mulyana</span><br>Version 2.0</div></div></footer><div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+const SUPABASE_URL="MASUKKAN_PROJECT_URL",SUPABASE_ANON_KEY="MASUKKAN_ANON_PUBLIC_KEY";
+const configured=window.supabase&&SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("MASUKKAN")&&!SUPABASE_ANON_KEY.includes("MASUKKAN");
+const $=x=>document.getElementById(x),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let db,cats=[],lessons=[],quizzes=[],terms=[],active=null,lastCat=null,level="Semua";
+function theme(t){document.documentElement.dataset.theme=t;localStorage.setItem("tkj-theme",t);$("theme").textContent=t==="dark"?"☀":"☾"}
+theme(localStorage.getItem("tkj-theme")||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark"));$("theme").onclick=()=>theme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+function toast(s){$("toast").textContent=s;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1900)}
+function view(id){document.querySelectorAll(".view").forEach(x=>x.classList.remove("active"));$(id).classList.add("active");window.scrollTo({top:0,behavior:"smooth"});reveal()}
+function home(){view("homeView");history.replaceState(null,"",location.pathname)}
+function about(){view("aboutView")}
+function glossaryView(){view("glossaryView");drawTerms()}
+function reveal(){const els=document.querySelectorAll(".reveal:not(.visible)");if(!("IntersectionObserver"in window)){els.forEach(x=>x.classList.add("visible"));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.08});els.forEach(x=>io.observe(x))}
+function status(s){$("status").textContent=s}
+function drawCards(){let q=$("search").value.toLowerCase(),f=$("filter").value;let arr=cats.filter(c=>(c.title+" "+c.description).toLowerCase().includes(q)||lessons.some(l=>l.category_id===c.id&&(l.title+" "+l.summary).toLowerCase().includes(q)&&(!f||l.level===f)));$("cards").innerHTML=arr.map((c,i)=>`<a class="card reveal" style="transition-delay:${i%3*50}ms" href="?kategori=${encodeURIComponent(c.slug)}" target="_blank" rel="noopener">${c.image_url?`<img class="cardimg" src="${esc(c.image_url)}" alt="${esc(c.title)}" loading="lazy">`:`<div class="cardimg"></div>`}<div class="cardbody"><div class="cardtop"><b>${esc(c.icon||"📘")}</b><span class="count">${lessons.filter(l=>l.category_id===c.id).length} materi</span></div><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p><div class="cardfoot">Jelajahi materi ↗</div></div></a>`).join("")||"<p class='empty'>Materi tidak ditemukan.</p>";reveal()}
+function openCat(slug,change=true){let c=cats.find(x=>x.slug===slug);if(!c){home();return}active=lastCat=c;level="Semua";$("catTitle").textContent=c.title;$("catDesc").textContent=c.description;$("catImage").src=c.image_url||"";$("catImage").style.display=c.image_url?"block":"none";document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("active",b.dataset.level==="Semua"));drawLessons();view("categoryView");if(change)history.replaceState(null,"","?kategori="+encodeURIComponent(slug))}
+function drawLessons(){let arr=lessons.filter(l=>l.category_id===active.id&&(level==="Semua"||l.level===level)).sort((a,b)=>a.sort_order-b.sort_order),done=JSON.parse(localStorage.getItem("tkj-done")||"[]").map(Number),all=lessons.filter(l=>l.category_id===active.id),n=all.filter(l=>done.includes(+l.id)).length;$("progressBar").style.width=(all.length?n/all.length*100:0)+"%";$("progressText").textContent=`${n} dari ${all.length} materi selesai`;
+let marks=JSON.parse(localStorage.getItem("tkj-marks")||"[]").map(Number);
+$("lessonList").innerHTML=arr.map((l,i)=>`<details class="lesson"><summary><span class="num">${String(i+1).padStart(2,"0")}</span><span><b>${esc(l.title)}</b><br><span class="meta">${esc(l.level)} · ${l.reading_minutes||6} menit baca ${done.includes(+l.id)?"· ✓ Selesai":""}</span></span></summary><div class="lessonbody">${l.image_url?`<img src="${esc(l.image_url)}" alt="${esc(l.image_alt||l.title)}" loading="lazy">`:""}${format(l.content)}<button class="smallbtn ${done.includes(+l.id)?"done":""}" onclick="toggleDone(${+l.id})">${done.includes(+l.id)?"✓ Selesai":"Tandai selesai"}</button><button class="smallbtn ${marks.includes(+l.id)?"done":""}" onclick="toggleMark(${+l.id})">${marks.includes(+l.id)?"🔖 Tersimpan":"☆ Bookmark"}</button><button class="smallbtn" onclick="quiz(${+l.id})">Uji pemahaman</button></div></details>`).join("")||"<p class='empty'>Belum ada materi pada tingkat ini.</p>"}
+function format(s){return String(s||"").split(/\n{2,}/).map(p=>p.startsWith("## ")?`<h4>${esc(p.slice(3))}</h4>`:`<p>${esc(p).replace(/\n/g,"<br>")}</p>`).join("")}
+function toggleDone(id){let a=JSON.parse(localStorage.getItem("tkj-done")||"[]").map(Number);a=a.includes(id)?a.filter(x=>x!==id):[...a,id];localStorage.setItem("tkj-done",JSON.stringify(a));drawLessons();toast("Progres diperbarui.")}
+function toggleMark(id){let a=JSON.parse(localStorage.getItem("tkj-marks")||"[]").map(Number);a=a.includes(id)?a.filter(x=>x!==id):[...a,id];localStorage.setItem("tkj-marks",JSON.stringify(a));drawLessons();toast("Bookmark diperbarui.")}
+function quiz(id){let l=lessons.find(x=>+x.id===id),qs=quizzes.filter(x=>+x.lesson_id===id);$("quizTitle").textContent="Kuis: "+l.title;window.qdata={qs,answers:{}};if(!qs.length){$("quizBody").innerHTML="<div class='panel'>Kuis untuk materi ini belum tersedia. Kuis dapat ditambahkan melalui tabel quizzes di Supabase.</div>"}else{$("quizBody").innerHTML=qs.map((q,i)=>`<div class="panel"><b>${i+1}. ${esc(q.question)}</b>${q.options.map((o,j)=>`<button class="quizopt" onclick="answer(${i},${j},this)">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join("")}<p class="meta" id="feed${i}"></p></div>`).join("")+"<button class='btn primary' onclick='grade()'>Periksa jawaban</button><div id='result'></div>"}view("quizView")}
+function answer(i,j,b){window.qdata.answers[i]=j;b.parentElement.querySelectorAll(".quizopt").forEach(x=>x.classList.remove("selected"));b.classList.add("selected")}
+function grade(){let {qs,answers}=window.qdata,n=0;qs.forEach((q,i)=>{let ok=answers[i]===q.correct_index;if(ok)n++;$("feed"+i).textContent=(ok?"Benar. ":"Belum tepat. ")+(q.explanation||"")});$("result").innerHTML=`<div class="panel">Nilai: ${Math.round(n/qs.length*100)}% (${n}/${qs.length} benar).</div>`}
+function backCategory(){if(lastCat)openCat(lastCat.slug,false);else home()}
+function drawTerms(){let q=($("glossSearch").value||"").toLowerCase(),a=terms.filter(t=>(t.term+" "+t.definition).toLowerCase().includes(q));$("terms").innerHTML=a.map(t=>`<div class="term"><b>${esc(t.term)}</b><p>${esc(t.definition)}</p></div>`).join("")||"<p class='empty'>Istilah tidak ditemukan.</p>"}
+$("search").oninput=drawCards;$("filter").onchange=drawCards;$("glossSearch").oninput=drawTerms;$("tabs").onclick=e=>{let b=e.target.closest("[data-level]");if(!b)return;level=b.dataset.level;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("active",x===b));drawLessons()};
+async function start(){if(!configured){status("Isi URL dan public key Supabase di index.html.");$("veil").classList.add("hide");return}try{db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);let rs=await Promise.all(["categories","lessons","quizzes","glossary"].map(t=>db.from(t).select("*").order(t==="categories"||t==="lessons"?"sort_order":"id")));rs.forEach(r=>{if(r.error)throw r.error});[cats,lessons,quizzes,terms]=rs.map(r=>r.data||[]);$("catCount").textContent=cats.length;$("lessonCount").textContent=lessons.length;drawCards();status(`${cats.length} bidang dan ${lessons.length} materi berhasil dimuat.`);let slug=new URLSearchParams(location.search).get("kategori");if(slug)openCat(slug,false)}catch(e){status("Gagal memuat database: "+e.message)}finally{setTimeout(()=>$("veil").classList.add("hide"),180)}}
+reveal();start();
+</script></body></html>
